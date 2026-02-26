@@ -1,4 +1,4 @@
-# PROJECT-1-Korean-Text-Classification
+# PROJECT 1
 Korean Text Classification
 # Korean Text Classification Dataset
 
